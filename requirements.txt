@@ -1,0 +1,8 @@
+anthropic>=2.18
+flask>=3.0
+twilio>=9.0
+gspread>=6.0
+google-auth>=2.0
+apscheduler>=3.10,<4
+python-dotenv>=1.0
+gunicorn>=22.0
